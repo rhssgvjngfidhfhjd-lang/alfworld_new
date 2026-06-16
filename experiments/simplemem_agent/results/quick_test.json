@@ -1,0 +1,158 @@
+[
+  {
+    "gamefile": "/home/lexi/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-SprayBottle-None-Toilet-411/trial_T20190909_110920_840864/game.tw-pddl",
+    "task_type": "pick_and_place",
+    "task_description": "put some spraybottle on toilet.",
+    "success": true,
+    "total_steps": 10,
+    "reward": 1,
+    "trajectory": [
+      {
+        "step": 0,
+        "action": "go to drawer 1",
+        "observation": "You arrive at drawer 1. The drawer 1 is closed.",
+        "reward": 0,
+        "done": false
+      },
+      {
+        "step": 1,
+        "action": "open drawer 1",
+        "observation": "You open the drawer 1. The drawer 1 is open. In it, you see nothing.",
+        "reward": 0,
+        "done": false
+      },
+      {
+        "step": 2,
+        "action": "go to drawer 2",
+        "observation": "You arrive at drawer 2. The drawer 2 is closed.",
+        "reward": 0,
+        "done": false
+      },
+      {
+        "step": 3,
+        "action": "open drawer 2",
+        "observation": "You open the drawer 2. The drawer 2 is open. In it, you see a candle 1, and a toiletpaper 2.",
+        "reward": 0,
+        "done": false
+      },
+      {
+        "step": 4,
+        "action": "go to drawer 3",
+        "observation": "You arrive at drawer 3. The drawer 3 is closed.",
+        "reward": 0,
+        "done": false
+      },
+      {
+        "step": 5,
+        "action": "open drawer 3",
+        "observation": "You open the drawer 3. The drawer 3 is open. In it, you see nothing.",
+        "reward": 0,
+        "done": false
+      },
+      {
+        "step": 6,
+        "action": "go to countertop 1",
+        "observation": "You arrive at countertop 1. On the countertop 1, you see a soapbar 1, and a spraybottle 1.",
+        "reward": 0,
+        "done": false
+      },
+      {
+        "step": 7,
+        "action": "take spraybottle 1 from countertop 1",
+        "observation": "You pick up the spraybottle 1 from the countertop 1.",
+        "reward": 0,
+        "done": false
+      },
+      {
+        "step": 8,
+        "action": "go to toilet 1",
+        "observation": "You arrive at toilet 1. On the toilet 1, you see a candle 2, a soapbottle 1, and a toiletpaper 3.",
+        "reward": 0,
+        "done": false
+      },
+      {
+        "step": 9,
+        "action": "move spraybottle 1 to toilet 1",
+        "observation": "You move the spraybottle 1 to the toilet 1.",
+        "reward": 1,
+        "done": true
+      }
+    ]
+  },
+  {
+    "gamefile": "/home/lexi/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-AlarmClock-None-Desk-307/trial_T20190907_072329_828593/game.tw-pddl",
+    "task_type": "pick_and_place",
+    "task_description": "put some alarmclock on desk.",
+    "success": true,
+    "total_steps": 4,
+    "reward": 1,
+    "trajectory": [
+      {
+        "step": 0,
+        "action": "go to sidetable 1",
+        "observation": "You arrive at sidetable 1. On the sidetable 1, you see a alarmclock 2, a alarmclock 1, a creditcard 1, a desklamp 1, a keychain 1, and a pen 1.",
+        "reward": 0,
+        "done": false
+      },
+      {
+        "step": 1,
+        "action": "take alarmclock 1 from sidetable 1",
+        "observation": "You pick up the alarmclock 1 from the sidetable 1.",
+        "reward": 0,
+        "done": false
+      },
+      {
+        "step": 2,
+        "action": "go to desk 1",
+        "observation": "You arrive at desk 1. On the desk 1, you see a book 2, a bowl 1, a cd 3, a cd 2, a cd 1, a cellphone 1, a keychain 2, and a pencil 2.",
+        "reward": 0,
+        "done": false
+      },
+      {
+        "step": 3,
+        "action": "move alarmclock 1 to desk 1",
+        "observation": "You move the alarmclock 1 to the desk 1.",
+        "reward": 1,
+        "done": true
+      }
+    ]
+  },
+  {
+    "gamefile": "/home/lexi/.cache/alfworld/json_2.1.1/train/pick_and_place_simple-HandTowel-None-Toilet-428/trial_T20190908_064310_434441/game.tw-pddl",
+    "task_type": "pick_and_place",
+    "task_description": "put a handtowel in toilet.",
+    "success": true,
+    "total_steps": 4,
+    "reward": 1,
+    "trajectory": [
+      {
+        "step": 0,
+        "action": "go to handtowelholder 1",
+        "observation": "You arrive at handtowelholder 1. On the handtowelholder 1, you see a handtowel 1.",
+        "reward": 0,
+        "done": false
+      },
+      {
+        "step": 1,
+        "action": "take handtowel 1 from handtowelholder 1",
+        "observation": "You pick up the handtowel 1 from the handtowelholder 1.",
+        "reward": 0,
+        "done": false
+      },
+      {
+        "step": 2,
+        "action": "go to toilet 1",
+        "observation": "You arrive at toilet 1. On the toilet 1, you see a candle 3, a candle 2, a candle 1, and a spraybottle 1.",
+        "reward": 0,
+        "done": false
+      },
+      {
+        "step": 3,
+        "action": "move handtowel 1 to toilet 1",
+        "observation": "You move the handtowel 1 to the toilet 1.",
+        "reward": 1,
+        "done": true
+      }
+    ]
+  }
+]

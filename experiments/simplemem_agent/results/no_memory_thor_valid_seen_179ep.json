@@ -1,0 +1,910 @@
+{
+  "config": {
+    "env_mode": "thor",
+    "use_memory": false,
+    "split": "valid_seen",
+    "num_episodes": 179
+  },
+  "summary": {
+    "success_rate": 12.849162011173185,
+    "total_success": 23,
+    "total_episodes": 179
+  },
+  "episodes": [
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "heat_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "heat_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "heat_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "heat_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": true,
+      "total_steps": 3
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": true,
+      "total_steps": 7
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": true,
+      "total_steps": 13
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "heat_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "heat_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "heat_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "heat_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": true,
+      "total_steps": 3
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": true,
+      "total_steps": 11
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": true,
+      "total_steps": 4
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": true,
+      "total_steps": 15
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "heat_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "heat_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": true,
+      "total_steps": 4
+    },
+    {
+      "task_type": "heat_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": true,
+      "total_steps": 4
+    },
+    {
+      "task_type": "heat_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": true,
+      "total_steps": 5
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": true,
+      "total_steps": 24
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "heat_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "heat_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": true,
+      "total_steps": 7
+    },
+    {
+      "task_type": "heat_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": true,
+      "total_steps": 4
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "heat_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": true,
+      "total_steps": 12
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "heat_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": true,
+      "total_steps": 8
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": true,
+      "total_steps": 5
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "heat_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "heat_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": true,
+      "total_steps": 9
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": true,
+      "total_steps": 8
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": true,
+      "total_steps": 40
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": true,
+      "total_steps": 5
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": true,
+      "total_steps": 4
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": true,
+      "total_steps": 23
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": true,
+      "total_steps": 7
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "cool_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_two_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "examine_in_light",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "clean_and_place",
+      "success": false,
+      "total_steps": 50
+    }
+  ]
+}

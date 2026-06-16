@@ -1,0 +1,47 @@
+# SimpleMem × ALFWorld Experiment Configuration
+
+env_mode: "tw"  # "tw" (text-only) or "thor" (visual)
+
+llm:
+  api_key_file: "../../apikey.txt"   # parsed at runtime for multi-key round-robin
+  api_key: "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"  # fallback single key
+  base_url: "https://integrate.api.nvidia.com/v1"
+  model: "qwen/qwen3-next-80b-a3b-instruct"
+  max_tokens: 50
+  temperature: 0.6
+
+simplemem:
+  path: "/home/lexi/SimpleMem/SimpleMem"
+  db_path: "/home/lexi/ALFWorld/alfworld/experiments/simplemem_agent/simplemem_db"
+  table_name: "alfworld"
+  window_size: 5
+  overlap_size: 0
+
+alfworld:
+  config_path: "/home/lexi/ALFWorld/alfworld/configs/base_config.yaml"
+  task_types: [1, 2, 3, 4, 5, 6]  # all task types
+  max_steps: 50
+  batch_size: 1
+
+thor:
+  display: ":1"
+  screen_width: 300
+  screen_height: 300
+  save_frames: false
+  controller_type: "oracle"
+
+omnimem:
+  path: "/home/lexi/SimpleMem/SimpleMem/OmniSimpleMem"
+  data_dir: "/home/lexi/ALFWorld/alfworld/experiments/simplemem_agent/omnimem_data"
+  visual_similarity_threshold: 0.9
+  max_key_frames: 5
+
+experiment:
+  bootstrap_episodes: 30
+  run_episodes: 50
+  eval_episodes: -1  # -1 means all available
+  history_length: 5  # number of recent actions to include in prompt
+  memory_top_k: 3    # number of memory entries to retrieve
+  stuck_threshold: 2  # consecutive "Nothing happens" before step-level retrieval
+  log_dir: "./logs"
+  results_dir: "./results"

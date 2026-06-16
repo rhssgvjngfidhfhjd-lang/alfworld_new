@@ -1,0 +1,64 @@
+{
+  "config": {
+    "use_memory": true,
+    "split": "train",
+    "num_episodes": 10
+  },
+  "summary": {
+    "success_rate": 90.0,
+    "total_success": 9,
+    "total_episodes": 10
+  },
+  "episodes": [
+    {
+      "task_type": "pick_and_place",
+      "success": true,
+      "total_steps": 8
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": true,
+      "total_steps": 4
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": true,
+      "total_steps": 4
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": true,
+      "total_steps": 5
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": true,
+      "total_steps": 8
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": true,
+      "total_steps": 4
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": true,
+      "total_steps": 4
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": false,
+      "total_steps": 50
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": true,
+      "total_steps": 5
+    },
+    {
+      "task_type": "pick_and_place",
+      "success": true,
+      "total_steps": 22
+    }
+  ]
+}
